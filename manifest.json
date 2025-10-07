@@ -1,0 +1,11 @@
+{
+	"id": "disable-callout-click",
+	"name": "Disable Callout Click",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "禁用callout的点击进入编辑模式功能，防止误触编辑",
+	"author": "nilmarko",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
