@@ -11,7 +11,7 @@
 
 ## 安装
 
-1. 下载此插件的文件
+1. 下载此插件的文件 (main.js、manifest.json)
 2. 将文件复制到 Obsidian 插件目录：`{VaultFolder}/.obsidian/plugins/disable-callout-click/`
 3. 在 Obsidian 设置中启用该插件
 
